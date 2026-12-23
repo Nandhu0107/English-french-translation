@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv*/
+env/
+.env
+.vscode/
+.idea/
+mt_en_fr/
+mt_en_fr-final/
+.gradio/
