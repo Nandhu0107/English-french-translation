@@ -25,8 +25,8 @@ The score of the base model before fine-tuning was not recorded, so these figure
 ## Getting Started
 
 ```bash
-git clone https://github.com/Nandhu0107/english-french-translation.git
-cd english-french-translation
+git clone https://github.com/Nandhu0107/English-french-translation.git
+cd English-french-translation
 python -m venv .venv
 ```
 
